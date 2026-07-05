@@ -8,49 +8,90 @@ function Privacy() {
 
       <main className="legal-page">
         <h1>Privacy Policy</h1>
-        <p className="legal-updated">Last updated: July 2026</p>
+
+        <p className="legal-updated">
+          Last updated: July 5, 2026
+        </p>
 
         <section>
           <h2>Overview</h2>
+
           <p>
-            The 2% Club is designed to help users identify eligible online
-            stores and earn cashback through affiliate partnerships. We aim to
-            keep the experience simple, transparent, and privacy-focused.
+            The 2% Club ("we", "our", or "us") is committed to protecting your
+            privacy. This Privacy Policy explains what information we collect,
+            how we use it, and the choices you have when using our website,
+            waitlist, and browser extension.
           </p>
         </section>
 
         <section>
-          <h2>Information We May Collect</h2>
+          <h2>Information We Collect</h2>
+
+          <p>We may collect:</p>
+
+          <ul>
+            <li>Email addresses submitted through our waitlist.</li>
+            <li>Basic usage information needed to improve our services.</li>
+            <li>
+              Information required to identify eligible cashback opportunities
+              while using our browser extension.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>How We Use Your Information</h2>
+
+          <p>Your information may be used to:</p>
+
+          <ul>
+            <li>Notify you when The 2% Club launches.</li>
+            <li>Provide cashback-related services.</li>
+            <li>Improve our website and browser extension.</li>
+            <li>Respond to support requests.</li>
+            <li>Protect against fraud or abuse.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Affiliate Relationships</h2>
+
           <p>
-            We may collect basic account information, waitlist email addresses,
-            and limited browsing information needed to detect whether the
-            website you are visiting is eligible for cashback.
+            The 2% Club may earn commissions through affiliate partnerships when
+            qualifying purchases are made. These partnerships never increase the
+            price you pay.
           </p>
         </section>
 
         <section>
-          <h2>How We Use Information</h2>
+          <h2>Data Storage</h2>
+
           <p>
-            We use information to operate the extension, identify supported
-            stores, track cashback activity, improve the product, and communicate
-            important updates.
+            We currently use Supabase to securely store waitlist information and
+            other application data.
           </p>
         </section>
 
         <section>
-          <h2>What We Do Not Do</h2>
+          <h2>Your Privacy</h2>
+
           <p>
-            We do not sell your personal information. We do not read private
-            messages, passwords, payment information, or unrelated browsing
-            content.
+            We do not sell your personal information. We strive to collect only
+            the information necessary to operate our services.
           </p>
         </section>
 
         <section>
           <h2>Contact</h2>
+
           <p>
-            Questions about this policy can be sent to{" "}
-            <a href="mailto:support@the2club.com">support@the2club.com</a>.
+            Questions about this Privacy Policy can be sent to:
+          </p>
+
+          <p>
+            <a href="mailto:tnaun597@gmail.com">
+              tnaun597@gmail.com
+            </a>
           </p>
         </section>
       </main>
