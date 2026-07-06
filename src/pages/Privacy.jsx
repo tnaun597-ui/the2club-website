@@ -89,7 +89,7 @@ function Privacy() {
           </p>
 
           <p>
-            <a href="mailto:tnaun597@gmail.com">
+            <a href="mailto:the2clubhelp@gmail.com">
               the2clubhelp@gmail.com
             </a>
           </p>
