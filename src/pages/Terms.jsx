@@ -105,7 +105,7 @@ function Terms() {
 
           <p>
             <a href="mailto:tnaun597@gmail.com">
-              tnaun597@gmail.com
+              the2clubhelp@gmail.com
             </a>
           </p>
         </section>
