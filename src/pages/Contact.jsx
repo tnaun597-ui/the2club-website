@@ -8,27 +8,33 @@ function Contact() {
 
       <main className="legal-page">
         <h1>Contact Us</h1>
-        <p className="legal-updated">Last updated: July 2026</p>
+
+        <p className="legal-updated">
+          Last updated: July 5, 2026
+        </p>
 
         <section>
-          <h2>Questions or feedback?</h2>
+          <h2>Get in Touch</h2>
           <p>
-            For support, feedback, partnerships, or general questions about The
-            2% Club, contact us by email.
+            We'd love to hear from you. Whether you have a question,
+            partnership opportunity, feature request, or need support,
+            feel free to reach out.
           </p>
         </section>
 
         <section>
           <h2>Email</h2>
           <p>
-            <a href="mailto:tnaun597@gmail.com">tnaun597@gmail.com</a>
+            <a href="mailto:the2clubhelp@gmail.com">
+              the2clubhelp@gmail.com
+            </a>
           </p>
         </section>
 
         <section>
           <h2>Response Time</h2>
           <p>
-            We typically respond within 1–2 business days.
+            We typically respond to all inquiries within 1–2 business days.
           </p>
         </section>
       </main>

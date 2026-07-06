@@ -28,6 +28,11 @@
   justify-content: center;
   font-size: 0.95rem;
   font-weight: 900;
+  text-decoration: none;
+}
+
+.footer-logo span {
+  color: #0f172a;
 }
 
 .footer-brand p {

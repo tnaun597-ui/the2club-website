@@ -1,11 +1,14 @@
+import { Link } from "react-router-dom";
 import "./Footer.css";
 
 function Footer() {
   return (
-    <footer className="footer" id="contact">
+    <footer className="footer">
       <div className="footer-brand">
         <div className="footer-logo">
-          <div className="footer-logo-mark">2%</div>
+          <Link to="/" className="footer-logo-mark">
+            2%
+          </Link>
           <span>The 2% Club</span>
         </div>
 
@@ -13,9 +16,9 @@ function Footer() {
       </div>
 
       <div className="footer-links">
-        <a href="#privacy">Privacy</a>
-        <a href="#terms">Terms</a>
-        <a href="mailto:support@the2club.com">Contact</a>
+        <Link to="/privacy">Privacy</Link>
+        <Link to="/terms">Terms</Link>
+        <Link to="/contact">Contact</Link>
       </div>
     </footer>
   );
