@@ -13,6 +13,9 @@ function Footer() {
         </div>
 
         <p>Never miss cashback again.</p>
+        <p className="footer-copyright">
+          © 2026 The 2% Club. All rights reserved.
+        </p>
       </div>
 
       <div className="footer-links">

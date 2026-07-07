@@ -14,8 +14,6 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  text-decoration: none;
-  color: #0f172a;
 }
 
 .logo-mark {
@@ -29,24 +27,36 @@
   justify-content: center;
   font-size: 1rem;
   font-weight: 900;
+  text-decoration: none;
 }
 
-.logo span {
+.logo-text {
+  color: #0f172a;
+}
+
+.logo-text span {
   color: #16a34a;
 }
 
 .nav-links {
   display: flex;
   gap: 35px;
+  align-items: center;
 }
 
-.nav-links a {
+.nav-links a,
+.nav-links button {
   text-decoration: none;
   color: #555;
   font-weight: 600;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links button:hover {
   color: #16a34a;
 }
 
@@ -59,5 +69,8 @@
   font-size: 1rem;
   font-weight: 700;
   cursor: pointer;
-  text-decoration: none;
+}
+
+.nav-button:hover {
+  background: #15803d;
 }
