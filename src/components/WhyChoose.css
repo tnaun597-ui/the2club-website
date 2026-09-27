@@ -7,44 +7,52 @@
 .why-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 30px;
+  gap: 24px;
 }
 
 .why-card {
   background: white;
-  padding: 40px 30px;
+  padding: 38px 28px;
   border-radius: 24px;
   text-align: center;
-  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
-  transition: 0.25s ease;
+  border: 1px solid #eef0f3;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.07);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
 }
 
 .why-card:hover {
   transform: translateY(-8px);
+  border-color: #d1fae5;
   box-shadow: 0 30px 70px rgba(15, 23, 42, 0.12);
 }
 
 .why-icon {
-  width: 80px;
-  height: 80px;
-  margin: 0 auto 25px;
+  width: 78px;
+  height: 78px;
+  margin: 0 auto 24px;
   border-radius: 20px;
   background: #eaf8ef;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 2.2rem;
+  font-size: 2.15rem;
 }
 
 .why-card h3 {
-  font-size: 1.45rem;
+  font-size: 1.4rem;
+  line-height: 1.25;
   color: #0f172a;
-  margin-bottom: 15px;
+  margin-bottom: 14px;
+  font-weight: 800;
 }
 
 .why-card p {
   color: #6b7280;
-  line-height: 1.8;
+  line-height: 1.75;
+  font-size: 0.98rem;
 }
 
 @media (max-width: 1000px) {
@@ -54,7 +62,23 @@
 }
 
 @media (max-width: 700px) {
+  .why-section {
+    margin-bottom: 100px;
+    padding: 0 20px;
+  }
+
   .why-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .why-card {
+    padding: 34px 24px;
+  }
+
+  .why-icon {
+    width: 72px;
+    height: 72px;
+    font-size: 2rem;
   }
 }

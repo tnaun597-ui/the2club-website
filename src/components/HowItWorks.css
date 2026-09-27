@@ -7,7 +7,7 @@
 
 .section-title {
   text-align: center;
-  max-width: 700px;
+  max-width: 760px;
   margin: 0 auto 70px;
 }
 
@@ -16,13 +16,15 @@
   font-weight: 800;
   font-size: 0.95rem;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 1.2px;
 }
 
 .section-title h2 {
   margin-top: 15px;
   font-size: 3rem;
+  line-height: 1.1;
   font-weight: 850;
+  letter-spacing: -1.2px;
   color: #0f172a;
 }
 
@@ -35,50 +37,121 @@
 
 .steps {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
 }
 
 .step-card {
+  position: relative;
   background: white;
-  padding: 40px;
+  padding: 38px 28px;
   border-radius: 24px;
   text-align: center;
-  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
-  transition: 0.25s;
+  border: 1px solid #eef0f3;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.07);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
 }
 
 .step-card:hover {
   transform: translateY(-8px);
+  border-color: #d1fae5;
   box-shadow: 0 30px 70px rgba(15, 23, 42, 0.12);
+}
+
+.step-number {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #f0fdf4;
+  color: #15803d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 800;
 }
 
 .step-icon {
   width: 80px;
   height: 80px;
-  margin: 0 auto 25px;
+  margin: 6px auto 25px;
   border-radius: 20px;
   background: #eaf8ef;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 2.3rem;
+  font-size: 2.2rem;
 }
 
 .step-card h3 {
-  font-size: 1.5rem;
-  margin-bottom: 15px;
+  font-size: 1.45rem;
+  margin-bottom: 14px;
   color: #0f172a;
+  font-weight: 800;
 }
 
 .step-card p {
   color: #6b7280;
-  line-height: 1.8;
-  font-size: 1rem;
+  line-height: 1.75;
+  font-size: 0.98rem;
 }
 
-@media (max-width: 900px) {
+.how-note {
+  max-width: 760px;
+  margin: 42px auto 0;
+  padding: 18px 22px;
+  border-radius: 16px;
+  background: #f8fafc;
+  color: #64748b;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.how-note strong {
+  color: #0f172a;
+}
+
+@media (max-width: 1000px) {
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .how-section {
+    margin-bottom: 100px;
+    padding: 90px 20px 0;
+  }
+
+  .section-title {
+    margin-bottom: 50px;
+  }
+
+  .section-title h2 {
+    font-size: 2.35rem;
+  }
+
+  .section-title p {
+    font-size: 1.05rem;
+  }
+
   .steps {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .step-card {
+    padding: 34px 24px;
+  }
+
+  .how-note {
+    margin-top: 30px;
   }
 }

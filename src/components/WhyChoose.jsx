@@ -6,11 +6,11 @@ function WhyChoose() {
       <div className="section-title">
         <span>Why The 2% Club</span>
 
-        <h2>Cashback without the clutter.</h2>
+        <h2>Cashback without the extra work.</h2>
 
         <p>
-          Built to feel simple, automatic, and trustworthy from the moment you
-          install it.
+          The 2% Club is built to make saving money easier, clearer, and less
+          forgettable while you shop online.
         </p>
       </div>
 
@@ -18,40 +18,44 @@ function WhyChoose() {
         <div className="why-card">
           <div className="why-icon">⚡</div>
 
-          <h3>Automatic Cashback</h3>
+          <h3>Easy to Use</h3>
 
           <p>
-            No coupon hunting. No activation clicks. Just shop normally.
+            Shop like you normally do. When cashback is available, we let you
+            know so you can activate it with one click.
+          </p>
+        </div>
+
+        <div className="why-card">
+          <div className="why-icon">🧠</div>
+
+          <h3>No More Forgetting</h3>
+
+          <p>
+            You should not have to remember to check a separate cashback site
+            before every purchase.
           </p>
         </div>
 
         <div className="why-card">
           <div className="why-icon">🔒</div>
 
-          <h3>Privacy First</h3>
+          <h3>Built for Transparency</h3>
 
           <p>
-            Your shopping data stays yours. Privacy and transparency come first.
+            We clearly show when cashback is available and only activate it
+            after you choose to continue.
           </p>
         </div>
 
         <div className="why-card">
           <div className="why-icon">💰</div>
 
-          <h3>Always Free</h3>
+          <h3>Free to Use</h3>
 
           <p>
-            Install the extension for free and earn cashback automatically.
-          </p>
-        </div>
-
-        <div className="why-card">
-          <div className="why-icon">📊</div>
-
-          <h3>One Dashboard</h3>
-
-          <p>
-            View pending, available and lifetime cashback from one clean place.
+            The extension is free, and cashback amounts may vary by participating
+            retailer and purchase eligibility.
           </p>
         </div>
       </div>

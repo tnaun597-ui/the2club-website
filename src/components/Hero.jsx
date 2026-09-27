@@ -7,21 +7,25 @@ function Hero() {
       <div className="hero-left">
         <div className="badge">Launching Soon for Chrome</div>
 
-        <h1>Never miss cashback again.</h1>
+        <h1>Save Money. Effortlessly.</h1>
 
         <p>
-          Shop like you always do. The 2% Club quietly detects eligible stores
-          and automatically activates cashback while you browse.
+          The 2% Club lets you know when cashback is available while you shop
+          online. Activate cashback with one click and keep more of your money.
         </p>
 
         <div className="actions">
           <a href="#waitlist" className="primary-button">
-            Join Waitlist
+            Get Early Access
           </a>
 
           <a href="#how" className="secondary-button">
             See How It Works
           </a>
+        </div>
+
+        <div className="hero-trust">
+          Free to use • One-click activation • No change to how you shop
         </div>
       </div>
 
