@@ -34,7 +34,7 @@ function Waitlist() {
       setStatusType("error");
     } else {
       setEmail("");
-      setStatus("You're in! We'll let you know when The 2% Club is ready.");
+      setStatus("You're in! We'll send Club updates.");
       setStatusType("success");
     }
 
@@ -44,13 +44,12 @@ function Waitlist() {
   return (
     <section className="waitlist-section" id="waitlist">
       <div className="waitlist-card">
-        <span className="waitlist-eyebrow">Launching Soon</span>
+        <span className="waitlist-eyebrow">Club Updates</span>
 
         <h2>Save Money. Effortlessly.</h2>
 
         <p>
-          Join the waitlist for early access to The 2% Club Chrome extension
-          and be one of the first to try effortless cashback.
+          Get updates about new participating stores, extension releases and reward availability.
         </p>
 
         <form className="waitlist-form" onSubmit={handleSubmit}>
@@ -66,7 +65,7 @@ function Waitlist() {
           />
 
           <button type="submit" disabled={loading}>
-            {loading ? "Joining..." : "Get Early Access"}
+            {loading ? "Joining..." : "Get Updates"}
           </button>
         </form>
 
