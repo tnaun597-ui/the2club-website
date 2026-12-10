@@ -27,8 +27,12 @@ try {
     if (!href || !href.includes('chromewebstore.google.com/detail/')) throw new Error(name + ': missing direct Chrome listing link');
     const storeButton = page.getByRole('button', { name: 'Explore Stores' });
     await storeButton.click();
-    const storeIsVisible = await page.locator('#stores').evaluate(el => { const r = el.getBoundingClientRect(); return r.top < window.innerHeight && r.bottom > 0; });
-    if (!storeIsVisible) throw new Error(name + ': stores navigation did not reach the section');
+    await page.waitForFunction(() => {
+      const el = document.querySelector('#stores');
+      if (!el) return false;
+      const r = el.getBoundingClientRect();
+      return r.top < window.innerHeight && r.bottom > 0;
+    }, null, { timeout: 5000 });
     for (const [route, heading] of [['/#/privacy','Privacy Policy'],['/#/terms','Terms of Service'],['/#/contact','Contact Us']]) {
       await page.goto(base + route.substring(1), { waitUntil: 'networkidle' });
       if (!(await page.getByRole('heading', { name: heading, exact: true }).count())) throw new Error(name + ': missing ' + heading);
