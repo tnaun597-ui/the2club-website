@@ -21,7 +21,10 @@ try {
     const headline = await page.getByRole('heading', { name: 'Shop smarter. Earn cashback.' }).count();
     if (!headline) throw new Error(name + ': hero headline missing');
     const overflow = await page.evaluate(() => Math.max(document.documentElement.scrollWidth, document.body.scrollWidth) - window.innerWidth);
-    if (overflow > 2) throw new Error(name + ': horizontal overflow ' + overflow + 'px');
+    if (overflow > 2) {
+      const offenders = await page.evaluate(() => [...document.querySelectorAll('*')].map(el => ({ tag:el.tagName.toLowerCase(), className:typeof el.className==='string'?el.className:'', right:Math.round(el.getBoundingClientRect().right), left:Math.round(el.getBoundingClientRect().left) })).filter(x=>x.right>window.innerWidth+2||x.left< -2).slice(0,25));
+      throw new Error(name + ': horizontal overflow ' + overflow + 'px; offending elements ' + JSON.stringify(offenders));
+    }
     const extension = page.getByRole('link', { name: 'View Chrome Extension' });
     const href = await extension.getAttribute('href');
     if (!href || !href.includes('chromewebstore.google.com/detail/')) throw new Error(name + ': missing direct Chrome listing link');
