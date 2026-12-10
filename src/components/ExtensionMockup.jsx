@@ -2,7 +2,7 @@ import "./ExtensionMockup.css";
 
 function ExtensionMockup() {
   return (
-    <div className="mockup-section">
+    <div className="mockup-section" aria-label="Illustration of the updated extension">
       <div className="browser-frame">
 
         <div className="browser-top">
@@ -11,7 +11,7 @@ function ExtensionMockup() {
           <div className="dot"></div>
 
           <div className="address-bar">
-            amazon.com
+            simpletics.com
           </div>
         </div>
 
@@ -26,22 +26,22 @@ function ExtensionMockup() {
             <div className="store-card">
 
               <div className="store-icon">
-                A
+                S
               </div>
 
               <div>
-                <h3>Amazon</h3>
+                <h3>Simpletics</h3>
                 <p>✓ Eligible Store</p>
               </div>
 
             </div>
 
             <div className="cashback-display">
-              ✓ Cashback Available
+              2% Cashback Available
             </div>
 
             <div className="active-status">
-              Activated Automatically
+              Activate Cashback
             </div>
 
           </div>
@@ -49,6 +49,7 @@ function ExtensionMockup() {
         </div>
 
       </div>
+      <p>Updated extension preview</p>
     </div>
   );
 }
