@@ -18,3 +18,17 @@ jobs:
       - run: npm run build
       - name: Audit dependencies
         run: npm audit --json > audit.json || true; node -e 'const a=require("./audit.json"); console.log(JSON.stringify(a.vulnerabilities || a.error, null, 2)); if(!a.metadata || a.error || a.metadata?.vulnerabilities?.critical || a.metadata?.vulnerabilities?.high) process.exit(1)'
+      - name: Generate compatible dependency repair
+        if: failure()
+        run: |
+          npm audit fix --package-lock-only --ignore-scripts || true
+          npm ci
+          npm run build
+          npm audit --audit-level=high
+      - name: Export repaired lockfile
+        if: always()
+        run: |
+          echo LOCKFILE_START
+          base64 -w 0 package-lock.json
+          echo
+          echo LOCKFILE_END
