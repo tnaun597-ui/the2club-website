@@ -21,7 +21,7 @@ function Footer() {
         </p>
 
         <p className="footer-disclaimer">
-          Cashback is available at participating retailers and may vary based on
+          We may earn affiliate commissions on qualifying purchases. Cashback is available at participating retailers and may vary based on
           merchant terms and qualifying purchases.
         </p>
 
@@ -35,7 +35,7 @@ function Footer() {
           <h4>Company</h4>
 
           <Link to="/">Home</Link>
-          <Link to="/about">About</Link>
+          
           <Link to="/contact">Contact</Link>
         </div>
 
@@ -44,7 +44,7 @@ function Footer() {
 
           <Link to="/privacy">Privacy Policy</Link>
           <Link to="/terms">Terms of Service</Link>
-          <Link to="/affiliate-disclosure">
+          <Link to="/terms">
             Affiliate Disclosure
           </Link>
         </div>
@@ -52,8 +52,8 @@ function Footer() {
         <div>
           <h4>Resources</h4>
 
-          <Link to="/faq">FAQ</Link>
-          <Link to="/supported-stores">Supported Stores</Link>
+          <Link to="/">FAQ on homepage</Link>
+          <Link to="/">Stores on homepage</Link>
         </div>
       </div>
     </footer>
