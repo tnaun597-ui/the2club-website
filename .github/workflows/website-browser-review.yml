@@ -9,6 +9,9 @@ permissions:
 jobs:
   browser-review:
     runs-on: ubuntu-24.04
+    env:
+      VITE_SUPABASE_URL: https://example.supabase.co
+      VITE_SUPABASE_ANON_KEY: browser-review-placeholder-key
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
