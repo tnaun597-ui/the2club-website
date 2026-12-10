@@ -10,7 +10,7 @@ function Terms() {
         <h1>Terms of Service</h1>
 
         <p className="legal-updated">
-          Last updated: July 5, 2026
+          Last updated: December 9, 2026
         </p>
 
         <section>
@@ -55,7 +55,7 @@ function Terms() {
         </section>
 
         <section>
-          <h2>User Responsibilities</h2>
+          <h2>Cashback and withdrawals</h2><p>Activate an offer before purchasing using the updated extension. Rewards depend on retailer reporting, attribution, eligibility and approval. Returns and excluded charges may reduce rewards. Withdrawals are not currently available.</p></section><section><h2>User Responsibilities</h2>
 
           <ul>
             <li>Provide accurate information when using our services.</li>
