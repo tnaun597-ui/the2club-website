@@ -133,3 +133,26 @@
   font-size: 17px;
   font-weight: 800;
 }
+/* Keep the browser mockup inside narrow mobile viewports. */
+.mockup-section,
+.browser-frame {
+  min-width: 0;
+  max-width: 100%;
+}
+.address-bar {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.extension-card {
+  max-width: 100%;
+}
+@media (max-width: 520px) {
+  .mockup-body { padding: 20px; min-height: 360px; }
+  .extension-header { padding: 18px 12px; font-size: 21px; }
+  .store-card { padding: 14px; margin: 12px; gap: 12px; }
+  .store-card h3 { font-size: 19px; }
+  .cashback-display { font-size: 21px; margin: 12px; }
+  .active-status { font-size: 15px; margin: 12px; }
+  .browser-top { padding: 0 12px; }
+  .address-bar { padding: 9px 10px; margin-left: 4px; }
+}

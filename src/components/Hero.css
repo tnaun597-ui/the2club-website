@@ -162,3 +162,8 @@
     gap: 8px;
   }
 }
+/* Let the mockup's flex column shrink without overflowing phones. */
+.hero-left, .hero-right { min-width: 0; }
+@media (max-width: 900px) {
+  .hero-left, .hero-right { width: 100%; }
+}

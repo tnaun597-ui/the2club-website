@@ -10,7 +10,7 @@ function Privacy() {
         <h1>Privacy Policy</h1>
 
         <p className="legal-updated">
-          Last updated: July 5, 2026
+          Last updated: December 9, 2026
         </p>
 
         <section>
@@ -31,7 +31,7 @@ function Privacy() {
 
           <ul>
             <li>Email addresses submitted through our waitlist.</li>
-            <li>Basic usage information needed to improve our services.</li>
+            <li>Account email and authentication information.</li><li>Merchant domains used to check offer availability, activation records, destination URLs without query strings or fragments, tracking references and reported transaction and reward information.</li>
             <li>
               Information required to identify eligible cashback opportunities
               while using our browser extension.
@@ -45,7 +45,7 @@ function Privacy() {
           <p>Your information may be used to:</p>
 
           <ul>
-            <li>Notify you when The 2% Club launches.</li>
+            <li>Send updates when you subscribe.</li>
             <li>Provide cashback-related services.</li>
             <li>Improve our website and browser extension.</li>
             <li>Respond to support requests.</li>
@@ -67,8 +67,7 @@ function Privacy() {
           <h2>Data Storage</h2>
 
           <p>
-            We currently use Supabase to securely store waitlist information and
-            other application data.
+            We use Supabase for authentication and application data, Render for our API, and affiliate networks such as Awin for tracking and reporting. When you activate an offer, a tracking reference is included in the affiliate redirect. Affiliate networks and retailers may use cookies and process information under their own privacy policies.
           </p>
         </section>
 

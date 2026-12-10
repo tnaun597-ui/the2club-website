@@ -43,10 +43,10 @@ function Navbar() {
       </div>
 
       <button
-        onClick={() => scrollToSection("waitlist")}
+        onClick={() => scrollToSection("stores")}
         className="nav-button"
       >
-        Join Waitlist
+        Explore Stores
       </button>
     </nav>
   );

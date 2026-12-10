@@ -5,33 +5,27 @@ function Hero() {
   return (
     <section className="hero">
       <div className="hero-left">
-        <div className="badge">Launching Soon for Chrome</div>
-
-        <h1>Save Money. Effortlessly.</h1>
-
-        <p>
-          The 2% Club lets you know when cashback is available while you shop
-          online. Activate cashback with one click and keep more of your money.
+        <div className="badge">Early access · Chrome extension</div>
+        <h1>Shop smarter. Earn cashback.</h1>
+        <p className="hero-description">
+          Discover cashback at participating stores, choose when to activate an offer,
+          and track eligible rewards in your Club account.
         </p>
-
         <div className="actions">
-          <a href="#waitlist" className="primary-button">
-            Get Early Access
+          <a href="https://chromewebstore.google.com/detail/the-2%25-club/aengdmpmkhclndmcidmipkdilmidnfpo" target="_blank" rel="noopener noreferrer" className="primary-button">
+            View Chrome Extension
           </a>
-
-          <a href="#how" className="secondary-button">
+          <a href="#how" onClick={(event) => { event.preventDefault(); document.getElementById("how")?.scrollIntoView({ behavior: "smooth" }); }} className="secondary-button">
             See How It Works
           </a>
         </div>
-
-        <div className="hero-trust">
-          Free to use • One-click activation • No change to how you shop
-        </div>
+        <p className="hero-trust">
+          The public Chrome Web Store listing currently contains our older demonstration version.
+          Live cashback activation is being tested in a newer release; rewards and withdrawals
+          are not yet available to the public.
+        </p>
       </div>
-
-      <div className="hero-right">
-        <ExtensionMockup />
-      </div>
+      <div className="hero-right"><ExtensionMockup /></div>
     </section>
   );
 }
