@@ -1,0 +1,33 @@
+name: Prepare Cloudflare website release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    env:
+      VITE_SUPABASE_URL: https://jrdyjtvimrafpdurgkwe.supabase.co
+      VITE_SUPABASE_ANON_KEY: sb_publishable_Daexud1ozqJ2eGGDqOXYMg_ETeI-WBg
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - run: npm run build
+      - name: Verify build assets
+        run: |
+          test -s dist/index.html
+          test -d dist/assets
+          grep -q "Shop smarter. Earn cashback" dist/index.html
+      - name: Upload website assets for Cloudflare
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloudflare-site-dist
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
