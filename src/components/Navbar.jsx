@@ -8,46 +8,25 @@ function Navbar() {
   function scrollToSection(sectionId) {
     if (location.pathname !== "/") {
       navigate("/");
-
-      setTimeout(() => {
-        document.getElementById(sectionId)?.scrollIntoView({
-          behavior: "smooth",
-          block: "start",
-        });
-      }, 100);
+      setTimeout(() => document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth", block: "start" }), 100);
     } else {
-      document.getElementById(sectionId)?.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      });
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
 
   return (
-    <nav className="navbar">
-      <div className="logo">
-        <Link to="/" className="logo-mark">
-          2%
-        </Link>
-
-        <div className="logo-text">
-          The <span>2%</span> Club
-        </div>
-      </div>
-
+    <nav className="navbar" aria-label="Main navigation">
+      <Link to="/" className="logo" aria-label="The 2% Club home">
+        <span className="logo-mark">2%</span>
+        <span className="logo-text">The <strong>2%</strong> Club</span>
+      </Link>
       <div className="nav-links">
-        <button onClick={() => scrollToSection("how")}>How it Works</button>
-        <Link to="/privacy">Privacy</Link>
-        <Link to="/terms">Terms</Link>
+        <button onClick={() => scrollToSection("how")}>How It Works</button>
+        <button onClick={() => scrollToSection("stores")}>Stores</button>
+        <button onClick={() => scrollToSection("faq")}>FAQ</button>
         <Link to="/contact">Contact</Link>
       </div>
-
-      <button
-        onClick={() => scrollToSection("stores")}
-        className="nav-button"
-      >
-        Explore Stores
-      </button>
+      <button onClick={() => scrollToSection("stores")} className="nav-button">Explore Stores <span aria-hidden="true">↗</span></button>
     </nav>
   );
 }
