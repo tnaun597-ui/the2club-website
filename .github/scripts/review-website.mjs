@@ -18,14 +18,14 @@ try {
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(base, { waitUntil: 'networkidle' });
     await page.screenshot({ path: 'screenshots/' + name + '-home.png', fullPage: true });
-    const headline = await page.getByRole('heading', { name: 'Shop smarter. Earn cashback.' }).count();
+    const headline = await page.getByRole('heading', { name: 'Earn Cashback While You Shop.' }).count();
     if (!headline) throw new Error(name + ': hero headline missing');
     const overflow = await page.evaluate(() => Math.max(document.documentElement.scrollWidth, document.body.scrollWidth) - window.innerWidth);
     if (overflow > 2) {
       const offenders = await page.evaluate(() => [...document.querySelectorAll('*')].map(el => ({ tag:el.tagName.toLowerCase(), className:typeof el.className==='string'?el.className:'', right:Math.round(el.getBoundingClientRect().right), left:Math.round(el.getBoundingClientRect().left) })).filter(x=>x.right>window.innerWidth+2||x.left< -2).slice(0,25));
       throw new Error(name + ': horizontal overflow ' + overflow + 'px; offending elements ' + JSON.stringify(offenders));
     }
-    const extension = page.getByRole('link', { name: 'View Chrome Extension' });
+    const extension = page.getByRole('link', { name: /View Chrome Extension/ });
     const href = await extension.getAttribute('href');
     if (!href || !href.includes('chromewebstore.google.com/detail/')) throw new Error(name + ': missing direct Chrome listing link');
     const storeButton = page.getByRole('button', { name: 'Explore Stores' });
