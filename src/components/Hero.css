@@ -167,3 +167,16 @@
 @media (max-width: 900px) {
   .hero-left, .hero-right { width: 100%; }
 }
+
+/* Early-access messaging below the installation buttons. */
+.hero-trust {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.55;
+}
+.hero-trust strong { color: #166534; }
+.hero-version-note { font-size: 0.82rem; color: #64748b; }
+@media (max-width: 900px) {
+  .hero-trust { align-items: center; }
+}

@@ -19,11 +19,10 @@ function Hero() {
             See How It Works
           </a>
         </div>
-        <p className="hero-trust">
-          The public Chrome Web Store listing currently contains our older demonstration version.
-          Live cashback activation is being tested in a newer release; rewards and withdrawals
-          are not yet available to the public.
-        </p>
+        <div className="hero-trust">
+          <p><strong>Early Access — We're Just Getting Started.</strong> The 2% Club is growing! Explore our Chrome extension and be among the first to experience new cashback features as they become available.</p>
+          <p className="hero-version-note">The Chrome Web Store currently offers our demo version. Cashback activation and withdrawals are not yet available in that public release.</p>
+        </div>
       </div>
       <div className="hero-right"><ExtensionMockup /></div>
     </section>
