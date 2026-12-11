@@ -23,7 +23,20 @@ jobs:
         run: |
           test -s dist/index.html
           test -d dist/assets
-          grep -q "Shop smarter. Earn cashback" dist/index.html
+          python3 .github/scripts/verify-cloudflare-build.py
+      - name: Make Cloudflare deployment ZIP
+        run: |
+          cd dist
+          zip -qr ../cloudflare-website-upload.zip .
+          cd ..
+          unzip -l cloudflare-website-upload.zip | head -30
+      - name: Upload Cloudflare-ready ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloudflare-website-upload
+          path: cloudflare-website-upload.zip
+          if-no-files-found: error
+          retention-days: 7
       - name: Upload website assets for Cloudflare
         uses: actions/upload-artifact@v4
         with:
