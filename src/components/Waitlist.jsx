@@ -19,6 +19,12 @@ function Waitlist() {
       return;
     }
 
+    if (!supabase) {
+      setStatus("Updates signup is temporarily unavailable. Please try again later.");
+      setStatusType("error");
+      return;
+    }
+
     setLoading(true);
     setStatus("");
     setStatusType("");
