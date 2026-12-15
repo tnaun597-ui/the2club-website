@@ -2,6 +2,7 @@ import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import HowItWorks from "../components/HowItWorks";
 import WhyChoose from "../components/WhyChoose";
+import Stores from "../components/Stores";
 import Waitlist from "../components/Waitlist";
 import Footer from "../components/Footer";
 
@@ -11,15 +12,7 @@ function Home() {
       <Navbar />
       <Hero />
       <HowItWorks />
-      <section className="legal-page" id="stores">
-        <h2>Participating stores</h2>
-        <section>
-          <h3>Simpletics — 2% cashback</h3>
-          <p>Eligible US purchases only. Activate through the updated extension before shopping. Taxes, shipping and other excluded charges do not qualify. Merchant terms apply.</p>
-          <a href="https://simpletics.com/" rel="noopener noreferrer">Visit Simpletics</a>
-        </section>
-        <p>More participating stores are coming. Offers may change.</p>
-      </section>
+      <Stores />
       <WhyChoose />
       <section className="legal-page" id="faq">
         <h2>Frequently asked questions</h2>
