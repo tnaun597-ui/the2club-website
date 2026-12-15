@@ -52,8 +52,8 @@ function Footer() {
         <div>
           <h4>Resources</h4>
 
-          <Link to="/">FAQ on homepage</Link>
-          <Link to="/">Stores on homepage</Link>
+          <Link to="/#faq">FAQ on homepage</Link>
+          <Link to="/#stores">Stores on homepage</Link>
         </div>
       </div>
     </footer>
