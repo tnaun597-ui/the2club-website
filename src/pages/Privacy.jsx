@@ -81,6 +81,17 @@ function Privacy() {
         </section>
 
         <section>
+          <h2>Extension tracking and your choices</h2>
+          <p>
+            The extension checks supported merchant domains for offer availability. An affiliate redirect
+            is initiated only when you choose to activate cashback. Activation may set or allow retailer
+            and affiliate-network cookies. To stop extension-based checks and activation, disable or
+            remove The 2% Club in Chrome at chrome://extensions. Existing affiliate cookies may
+            remain subject to your browser settings and the relevant network or retailer policies.
+          </p>
+        </section>
+
+        <section>
           <h2>Contact</h2>
 
           <p>
