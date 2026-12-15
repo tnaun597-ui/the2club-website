@@ -1,7 +1,7 @@
 name: Website browser review
 on:
   push:
-    branches: ['launch/**']
+    branches: [main, 'launch/**']
   pull_request:
     branches: [main]
 permissions:
