@@ -51,6 +51,7 @@ function Footer() {
 
         <div>
           <h4>Resources</h4>
+          <a href="/?forgot-password">Forgot password?</a>
 
           <Link to="/" onClick={() => setTimeout(() => document.getElementById("faq")?.scrollIntoView({ behavior: "smooth" }), 100)}>FAQ on homepage</Link>
           <Link to="/" onClick={() => setTimeout(() => document.getElementById("stores")?.scrollIntoView({ behavior: "smooth" }), 100)}>Stores on homepage</Link>
