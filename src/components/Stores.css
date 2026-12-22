@@ -25,3 +25,4 @@
 @media (max-width: 920px) { .stores-section { padding: 70px 18px; } .stores-top { display: block; } .stores-count { display: inline-flex; margin-top: 18px; } .stores-grid { grid-template-columns: 1fr; max-width: 540px; margin: auto; } .store-card { padding: 25px; } .store-details { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .store-card { transition: none; } }
 
+.store-brand.store-brand-compact { width: 106px; height: 34px; border: 0; flex: none; }

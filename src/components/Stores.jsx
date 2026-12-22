@@ -1,35 +1,7 @@
 import MerchantLogo from "./MerchantLogo";
 import "./Stores.css";
 
-const stores = [
-  {
-    name: "AliExpress",
-    category: "Marketplace",
-    advertiserId: 6378,
-    rate: "Up to 2% cashback",
-    details: "Rates vary by category on eligible US orders. Some items are excluded.",
-    href: "https://www.aliexpress.com/",
-    action: "Explore AliExpress"
-  },
-  {
-    name: "Simpletics",
-    category: "Home & Lifestyle",
-    advertiserId: 117109,
-    rate: "2% cashback",
-    details: "Eligible US purchases only. Merchant exclusions and restrictions on taxes and shipping apply.",
-    href: "https://simpletics.com/",
-    action: "Explore Simpletics"
-  },
-  {
-    name: "Tribesigns",
-    category: "Home & Furniture",
-    advertiserId: 92307,
-    rate: "2% cashback",
-    details: "Activate in version 0.2.3 or later to open the Tribesigns homepage. Eligible purchases only.",
-    href: "https://tribesigns.com/",
-    action: "Explore Tribesigns"
-  }
-];
+import stores from "../../merchants.json";
 
 function Stores() {
   return (
@@ -47,16 +19,16 @@ function Stores() {
           {stores.map((store) => (
             <article className="store-card" key={store.name}>
               <div className="store-card-top">
-                <MerchantLogo advertiserId={store.advertiserId} name={store.name} />
-                <span className="store-rate">{store.rate}</span>
+                <MerchantLogo store={store} />
+                <span className="store-rate">{"up_to" === store.rateType ? "Up to " : ""}{store.cashbackRate}% cashback</span>
               </div>
               <div className="store-card-body">
                 <p className="store-category">{store.category}</p>
                 <h3>{store.name}</h3>
                 <p className="store-details">{store.details}</p>
               </div>
-              <a className="store-link" href={store.href} target="_blank" rel="noopener noreferrer" aria-label={`${store.action} in a new tab`}>
-                {store.action} <span aria-hidden="true">↗</span>
+              <a className="store-link" href={store.href} target="_blank" rel="noopener noreferrer" aria-label={`Explore ${store.name} in a new tab`}>
+                Explore {store.name} <span aria-hidden="true">↗</span>
               </a>
             </article>
           ))}

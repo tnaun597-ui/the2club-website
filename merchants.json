@@ -1,0 +1,58 @@
+[
+  {
+    "name": "AliExpress",
+    "domain": "aliexpress.com",
+    "aliases": [
+      "aliexpress.us"
+    ],
+    "category": "Marketplace",
+    "cashbackRate": 2,
+    "rateType": "up_to",
+    "advertiserId": 6378,
+    "affiliateLink": "https://www.awin1.com/cread.php?awinmid=6378&awinaffid=3125514",
+    "logo": "aliexpress.png",
+    "logoSource": "https://ui.awin.com/images/upload/merchant/profile/6378.png",
+    "href": "https://www.aliexpress.com/",
+    "details": "Rates vary by category on eligible US orders. Some items are excluded.",
+    "logoSize": [
+      168,
+      42
+    ]
+  },
+  {
+    "name": "Simpletics",
+    "domain": "simpletics.com",
+    "aliases": [],
+    "category": "Home & Lifestyle",
+    "cashbackRate": 2,
+    "rateType": "fixed",
+    "advertiserId": 117109,
+    "affiliateLink": "https://www.awin1.com/cread.php?awinmid=117109&awinaffid=3125514",
+    "logo": "simpletics.png",
+    "logoSource": "https://ui.awin.com/images/upload/merchant/profile/117109.png",
+    "href": "https://simpletics.com/",
+    "details": "Eligible US purchases only. Merchant exclusions and restrictions on taxes and shipping apply.",
+    "logoSize": [
+      168,
+      168
+    ]
+  },
+  {
+    "name": "Tribesigns",
+    "domain": "tribesigns.com",
+    "aliases": [],
+    "category": "Home & Furniture",
+    "cashbackRate": 2,
+    "rateType": "fixed",
+    "advertiserId": 92307,
+    "affiliateLink": "https://www.awin1.com/cread.php?awinmid=92307&awinaffid=3125514",
+    "logo": "tribesigns.jpg",
+    "logoSource": "https://ui.awin.com/images/upload/merchant/profile/92307.png",
+    "href": "https://tribesigns.com/",
+    "details": "Activate in version 0.2.3 or later to open the Tribesigns homepage. Eligible purchases only.",
+    "logoSize": [
+      168,
+      168
+    ]
+  }
+]

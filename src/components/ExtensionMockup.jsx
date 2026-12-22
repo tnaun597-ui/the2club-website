@@ -1,6 +1,10 @@
 import "./ExtensionMockup.css";
 
+import stores from "../../merchants.json";
+import MerchantLogo from "./MerchantLogo";
+
 function ExtensionMockup() {
+  const preview = stores.find(store => store.rateType === "fixed") || stores[0];
   return (
     <div className="mockup-section" aria-label="Illustrative preview of the Club account interface">
       <div className="club-preview">
@@ -20,8 +24,8 @@ function ExtensionMockup() {
             <p>Illustrative balance only. Not real earnings.</p>
           </div>
           <div className="preview-detail"><span>Account status</span><strong className="preview-status">Preview</strong></div>
-          <div className="preview-detail"><span>Supported store</span><strong>Simpletics</strong></div>
-          <div className="preview-detail"><span>Cashback offer</span><strong>2% eligible purchases</strong></div>
+          <div className="preview-detail"><span>Supported store</span><MerchantLogo store={preview} compact /></div>
+          <div className="preview-detail"><span>Cashback offer</span><strong>{preview.rateType === "up_to" ? "Up to " : ""}{preview.cashbackRate}% eligible purchases</strong></div>
           <div className="preview-notice"><span aria-hidden="true">ⓘ</span><p><strong>Early Access</strong><br />Cashback activation and withdrawals are not yet available in the public demo.</p></div>
           <div className="preview-tabs" aria-hidden="true"><span>⌂<small>Account</small></span><span>◇<small>Stores</small></span><span>ⓘ<small>Help</small></span></div>
         </div>
