@@ -1,33 +1,31 @@
+import MerchantLogo from "./MerchantLogo";
 import "./Stores.css";
 
 const stores = [
   {
     name: "AliExpress",
-    category: "Marketplace · thousands of products",
-    mark: "A",
-    className: "aliexpress",
+    category: "Marketplace",
+    advertiserId: 6378,
     rate: "Up to 2% cashback",
-    details: "Eligible US orders only. Rates vary by product category; some products and orders earn no cashback. Activate in the extension before ordering.",
+    details: "Rates vary by category on eligible US orders. Some items are excluded.",
     href: "https://www.aliexpress.com/",
     action: "Explore AliExpress"
   },
   {
     name: "Simpletics",
-    category: "Home & lifestyle",
-    mark: "S",
-    className: "simpletics",
+    category: "Home & Lifestyle",
+    advertiserId: 117109,
     rate: "2% cashback",
-    details: "Eligible US purchases only. Exclusions, merchant terms, taxes and shipping restrictions apply. Activate in the extension before buying.",
+    details: "Eligible US purchases only. Merchant exclusions and restrictions on taxes and shipping apply.",
     href: "https://simpletics.com/",
     action: "Explore Simpletics"
   },
   {
     name: "Tribesigns",
     category: "Home & Furniture",
-    mark: <img alt="" referrerPolicy="no-referrer" src="https://ui.awin.com/images/upload/merchant/profile/92307.png" />,
-    className: "tribesigns",
+    advertiserId: 92307,
     rate: "2% cashback",
-    details: "Use extension version 0.2.3 or later to activate before shopping. Activation takes you to the Tribesigns homepage. Only eligible purchases earn cashback.",
+    details: "Activate in version 0.2.3 or later to open the Tribesigns homepage. Eligible purchases only.",
     href: "https://tribesigns.com/",
     action: "Explore Tribesigns"
   }
@@ -41,15 +39,15 @@ function Stores() {
           <div>
             <span className="stores-eyebrow"><span aria-hidden="true" className="stores-dot" /> WHERE TO SHOP</span>
             <h2 id="stores-heading">Your favorite stores.<br /><span>A little more back.</span></h2>
-            <p className="stores-intro">Discover the retailers featured by The 2% Club. Activate an eligible offer through the extension before you shop.</p>
+            <p className="stores-intro">Activate cashback in the extension before you shop.</p>
           </div>
-          <span className="stores-count">3 supported stores</span>
+          <span className="stores-count">{stores.length} supported stores</span>
         </div>
         <div className="stores-grid">
           {stores.map((store) => (
             <article className="store-card" key={store.name}>
               <div className="store-card-top">
-                <div className={`store-brand ${store.className}`} aria-hidden="true">{store.mark}</div>
+                <MerchantLogo advertiserId={store.advertiserId} name={store.name} />
                 <span className="store-rate">{store.rate}</span>
               </div>
               <div className="store-card-body">
@@ -63,7 +61,7 @@ function Stores() {
             </article>
           ))}
         </div>
-        <p className="stores-footnote"><strong>Early access:</strong> cashback activation and purchase tracking are being validated. Rewards are not guaranteed and withdrawals are not yet available. Store links above are informational; activate through the extension to initiate eligible tracking.</p>
+        <p className="stores-footnote">Store links don’t activate cashback. Rewards depend on merchant verification and aren’t guaranteed. Withdrawals are currently unavailable.</p>
       </div>
     </section>
   );
