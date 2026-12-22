@@ -38,7 +38,7 @@ for (const m of catalog) {
   files.set(file,`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><image width="${w}" height="${h}" xlink:href="data:image/${type};base64,${bytes.toString('base64')}"/></svg>\n`);
 }
 if (extension) {
-  const dir=join(extension,'assets/logos');
+  const dir=join(extension,'assets/merchant-logos');
   mkdirSync(dir,{recursive:true});
   for (const [name,svg] of files) writeFileSync(join(dir,name),svg);
   writeFileSync(join(extension,'content/merchants.js'),'const TPC_MERCHANTS = '+JSON.stringify(catalog,null,2)+';\n');

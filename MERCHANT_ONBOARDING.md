@@ -12,7 +12,7 @@ Run the following from the website checkout with the extension checked out besid
 node .github/scripts/merchants.mjs ../the2club-extension
 ```
 
-Commit both sets of changes. This validates the catalog and generates the extension’s content/merchants.js and assets/logos SVG containers with the original image bytes embedded. Do not edit generated entries separately. The website uses MerchantLogo and the extension uses createTPCMerchantLogo. The list, active store, confirmation and account preview share these data. Use these components for any new merchant rows in dashboards and purchase history. Resolve by verified merchant domain or ID. Unknown merchants should show readable text without a guessed logo. Never label an unrelated withdrawal with a store brand.
+Commit both sets of changes. This validates the catalog and generates the extension’s content/merchants.js and assets/merchant-logos SVG containers with the original image bytes embedded. Do not edit generated entries separately. The website uses MerchantLogo and the extension uses createTPCMerchantLogo. The list, active store, confirmation and account preview share these data. Use these components for any new merchant rows in dashboards and purchase history. Resolve by verified merchant domain or ID. Unknown merchants should show readable text without a guessed logo. Never label an unrelated withdrawal with a store brand.
 
 ## Launch checks
 
