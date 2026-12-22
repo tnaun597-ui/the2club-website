@@ -26,8 +26,8 @@ const stores = [
     category: "Home & Furniture",
     mark: <img alt="" referrerPolicy="no-referrer" src="https://ui.awin.com/images/upload/merchant/profile/92307.png" />,
     className: "tribesigns",
-    rate: "2% planned",
-    details: "Cashback is pending merchant approval. Purchases made now won’t earn the planned 2% cashback.",
+    rate: "2% cashback",
+    details: "Use extension version 0.2.3 or later to activate before shopping. Activation takes you to the Tribesigns homepage. Only eligible purchases earn cashback.",
     href: "https://tribesigns.com/",
     action: "Explore Tribesigns"
   }
@@ -43,7 +43,7 @@ function Stores() {
             <h2 id="stores-heading">Your favorite stores.<br /><span>A little more back.</span></h2>
             <p className="stores-intro">Discover the retailers featured by The 2% Club. Activate an eligible offer through the extension before you shop.</p>
           </div>
-          <span className="stores-count">2 supported · 1 pending</span>
+          <span className="stores-count">3 supported stores</span>
         </div>
         <div className="stores-grid">
           {stores.map((store) => (
