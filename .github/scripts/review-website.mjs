@@ -25,6 +25,9 @@ try {
       const offenders = await page.evaluate(() => [...document.querySelectorAll('*')].map(el => ({ tag:el.tagName.toLowerCase(), className:typeof el.className==='string'?el.className:'', right:Math.round(el.getBoundingClientRect().right), left:Math.round(el.getBoundingClientRect().left) })).filter(x=>x.right>window.innerWidth+2||x.left< -2).slice(0,25));
       throw new Error(name + ': horizontal overflow ' + overflow + 'px; offending elements ' + JSON.stringify(offenders));
     }
+    const consent = page.getByRole('checkbox', { name: /I agree to the Terms/ });
+    if (await consent.isChecked() || await page.locator('a[href*="chromewebstore"]').count()) throw new Error('Consent must precede the listing link');
+    await consent.check();
     const extension = page.getByRole('link', { name: /View Chrome Extension/ });
     const href = await extension.getAttribute('href');
     if (!href || !href.includes('chromewebstore.google.com/detail/')) throw new Error(name + ': missing direct Chrome listing link');

@@ -10,13 +10,14 @@ function Terms() {
         <h1>Terms of Service</h1>
 
         <p className="legal-updated">
-          Last updated: December 9, 2026
+          Last updated: December 24, 2026
         </p>
 
         <section>
           <h2>Acceptance of These Terms</h2>
 
           <p>
+            Before installing the extension, review our <a href="#/privacy">Privacy Policy</a> and agree to these terms.
             By accessing or using The 2% Club website, waitlist, browser
             extension, or related services, you agree to these Terms of Service.
             If you do not agree, please do not use our services.
@@ -55,7 +56,7 @@ function Terms() {
         </section>
 
         <section>
-          <h2>Cashback and withdrawals</h2><p>Activate an offer before purchasing using the updated extension. Rewards depend on retailer reporting, attribution, eligibility and approval. Returns and excluded charges may reduce rewards. Withdrawals are not currently available.</p></section><section><h2>User Responsibilities</h2>
+          <h2>Cashback and withdrawals</h2><p>Choosing Activate Cashback opens an affiliate link and may cause the retailer or network to set tracking cookies. We may earn a commission. To skip tracking through the Club, leave the offer inactive. A pending amount is an estimate and can be reduced or reversed. Rewards depend on retailer reporting, attribution, eligibility and approval. Returns and excluded charges may reduce rewards. Withdrawals are not currently available.</p></section><section><h2>User Responsibilities</h2>
 
           <ul>
             <li>Provide accurate information when using our services.</li>
