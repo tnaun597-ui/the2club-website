@@ -46,8 +46,7 @@ function HowItWorks() {
           <h3>Activate Cashback</h3>
 
           <p>
-            Click once to activate the available cashback offer before
-            completing your purchase.
+            Sign in with a verified email. Choosing Activate Cashback opens an affiliate link and may set tracking cookies. We may earn a commission.
           </p>
         </div>
 
@@ -55,11 +54,10 @@ function HowItWorks() {
           <div className="step-number">4</div>
           <div className="step-icon">💰</div>
 
-          <h3>Earn Cashback</h3>
+          <h3>Check your balance</h3>
 
           <p>
-            Complete an eligible purchase and earn cashback according to the
-            participating retailer&apos;s terms.
+            Reported cashback may appear as pending while the retailer reviews your order. Returns or exclusions can change the amount. Withdrawals are unavailable.
           </p>
         </div>
       </div>

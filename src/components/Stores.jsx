@@ -33,7 +33,7 @@ function Stores() {
             </article>
           ))}
         </div>
-        <p className="stores-footnote">Store links don’t activate cashback. Rewards depend on merchant verification and aren’t guaranteed. Withdrawals are currently unavailable.</p>
+        <p className="stores-footnote">These links open stores directly. If you activate cashback in the extension, we may earn a commission. Rewards depend on merchant verification and aren’t guaranteed. Withdrawals are currently unavailable.</p>
       </div>
     </section>
   );

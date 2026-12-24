@@ -1,7 +1,9 @@
+import { useState } from "react";
 import "./Hero.css";
 import ExtensionMockup from "./ExtensionMockup";
 
 function Hero() {
+  const [accepted, setAccepted] = useState(false);
   return (
     <section className="hero" aria-labelledby="hero-heading">
       <div className="hero-inner">
@@ -17,8 +19,13 @@ function Hero() {
             <li><span aria-hidden="true">↗</span> Activate offers with one click</li>
             <li><span aria-hidden="true">▣</span> Track your cashback in your Club account</li>
           </ul>
+          <div className="hero-trust">
+            <p>Choosing <strong>Activate Cashback</strong> opens an affiliate link and may set tracking cookies. We may earn a commission on qualifying purchases.</p>
+            <p>Before installing, review the <a href="#/terms" target="_blank" rel="noopener noreferrer">Terms of Service</a> and <a href="#/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</p>
+            <label><input type="checkbox" checked={accepted} onChange={event => setAccepted(event.target.checked)} /> I agree to the Terms of Service.</label>
+          </div>
           <div className="actions">
-            <a href="https://chromewebstore.google.com/detail/the-2%25-club/aengdmpmkhclndmcidmipkdilmidnfpo" target="_blank" rel="noopener noreferrer" className="primary-button">
+            <a aria-disabled={!accepted} href={accepted ? "https://chromewebstore.google.com/detail/the-2%25-club/aengdmpmkhclndmcidmipkdilmidnfpo" : undefined} target="_blank" rel="noopener noreferrer" className="primary-button">
               <span aria-hidden="true">✦</span> View Chrome Extension <span aria-hidden="true">↗</span>
             </a>
             <a href="#how" onClick={(event) => { event.preventDefault(); document.getElementById("how")?.scrollIntoView({ behavior: "smooth" }); }} className="secondary-button">
@@ -27,7 +34,7 @@ function Hero() {
           </div>
           <div className="hero-trust">
             <p><strong>Early access — more stores and features are on the way.</strong></p>
-            <p className="hero-version-note">The public Chrome extension is currently a demo release. Cashback activation, rewards, and withdrawals are not yet available to public users.</p>
+            <p className="hero-version-note">Activate offers at supported stores. We’re still validating purchase tracking. Reported rewards may appear as pending. Withdrawals are unavailable.</p>
           </div>
         </div>
         <div className="hero-right"><ExtensionMockup /></div>

@@ -10,7 +10,7 @@ function Privacy() {
         <h1>Privacy Policy</h1>
 
         <p className="legal-updated">
-          Last updated: December 9, 2026
+          Last updated: December 24, 2026
         </p>
 
         <section>
@@ -67,7 +67,7 @@ function Privacy() {
           <h2>Data Storage</h2>
 
           <p>
-            We use Supabase for authentication and application data, Render for our API, and affiliate networks such as Awin for tracking and reporting. When you activate an offer, a tracking reference is included in the affiliate redirect. Affiliate networks and retailers may use cookies and process information under their own privacy policies.
+            We use Supabase for authentication and application data, Render for our API, and affiliate networks such as Awin for tracking and reporting. When you choose Activate Cashback, the network receives a tracking reference, the merchant destination and request information such as your IP address and browser type. If we enable Sovrn Commerce, its redirect will include a campaign identifier, destination and a random click ID. Retailers and networks may report order amounts, commissions, cancellations and returns so we can match rewards to your account. Affiliate networks and retailers may use cookies and process information under their own privacy policies.
           </p>
         </section>
 
@@ -86,7 +86,7 @@ function Privacy() {
             The extension checks supported merchant domains for offer availability. An affiliate redirect
             is initiated only when you choose to activate cashback. Activation may set or allow retailer
             and affiliate-network cookies. To stop extension-based checks and activation, disable or
-            remove The 2% Club in Chrome at chrome://extensions. Existing affiliate cookies may
+            remove The 2% Club in Chrome at chrome://extensions. You can also skip activation or clear cookies in Chrome’s site data settings. Existing affiliate cookies may
             remain subject to your browser settings and the relevant network or retailer policies.
           </p>
         </section>

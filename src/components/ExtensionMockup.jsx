@@ -26,7 +26,7 @@ function ExtensionMockup() {
           <div className="preview-detail"><span>Account status</span><strong className="preview-status">Preview</strong></div>
           <div className="preview-detail"><span>Supported store</span><MerchantLogo store={preview} compact /></div>
           <div className="preview-detail"><span>Cashback offer</span><strong>{preview.rateType === "up_to" ? "Up to " : ""}{preview.cashbackRate}% eligible purchases</strong></div>
-          <div className="preview-notice"><span aria-hidden="true">ⓘ</span><p><strong>Early Access</strong><br />Cashback activation and withdrawals are not yet available in the public demo.</p></div>
+          <div className="preview-notice"><span aria-hidden="true">ⓘ</span><p><strong>Early Access</strong><br />Activate at supported stores. Pending rewards can change. Withdrawals are unavailable.</p></div>
           <div className="preview-tabs" aria-hidden="true"><span>⌂<small>Account</small></span><span>◇<small>Stores</small></span><span>ⓘ<small>Help</small></span></div>
         </div>
       </div>
