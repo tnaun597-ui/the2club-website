@@ -14,6 +14,16 @@ function Home() {
       <HowItWorks />
       <Stores />
       <WhyChoose />
+      <section className="shopping-discovery" aria-labelledby="walmart-heading">
+        <div>
+          <h2 id="walmart-heading">Discover Walmart</h2>
+          <p>This link may take you to a specific Walmart product.</p>
+          <p><strong>Affiliate disclosure</strong> — We may earn a commission if you buy through this link.</p>
+        </div>
+        <a href="https://sovrn.co/8ctcrvb" rel="sponsored nofollow noopener" target="_blank">
+          Explore Walmart <span aria-hidden="true">↗</span>
+        </a>
+      </section>
       <section className="legal-page" id="faq">
         <h2>Frequently asked questions</h2>
         <section><h3>How do I activate cashback?</h3><p>Use the updated Chrome extension, sign in with a verified email, and select Activate Cashback at a supported store before purchasing. Activation initiates affiliate tracking; it does not guarantee a reward.</p></section>
