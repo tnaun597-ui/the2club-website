@@ -54,3 +54,37 @@ body {
   color: #16a34a;
   font-weight: 700;
 }
+.shopping-discovery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  max-width: 1180px;
+  margin: 48px auto;
+  width: calc(100% - 48px);
+  padding: clamp(20px, 4vw, 36px);
+  border: 1px solid #dbe7e0;
+  border-radius: 20px;
+  background: #fff;
+}
+
+.shopping-discovery > div { flex: 1 1 480px; }
+.shopping-discovery h2 { font-size: 1.5rem; letter-spacing: -.03em; }
+.shopping-discovery p { margin-top: 6px; color: #475569; line-height: 1.55; }
+
+.shopping-discovery a {
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: #147a52;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+}
+
+.shopping-discovery a:hover { background: #105d40; }
+.shopping-discovery a:focus-visible { outline: 3px solid #111827; outline-offset: 4px; }
+
+@media (max-width: 600px) {
+  .shopping-discovery a { width: 100%; }
+}
