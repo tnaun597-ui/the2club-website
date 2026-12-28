@@ -1,9 +1,11 @@
 import MerchantLogo from "./MerchantLogo";
 import "./Stores.css";
 
-import stores from "../../merchants.json";
+import catalog from "../../merchants.json";
 
 function Stores() {
+  const stores = catalog.filter(s => s.active && s.cashbackEligible && s.logoReady &&
+    (s.strategy === "aliexpress" || Date.parse(s.stopAt) > Date.now()));
   return (
     <section className="stores-section" id="stores" aria-labelledby="stores-heading">
       <div className="stores-shell">

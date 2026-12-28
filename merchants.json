@@ -17,13 +17,36 @@
     "logoSize": [
       168,
       42
-    ]
+    ],
+    "id": "aliexpress",
+    "network": "awin",
+    "commission": null,
+    "strategy": "aliexpress",
+    "expiresLocal": null,
+    "stopAt": null,
+    "active": true,
+    "cashbackEligible": true,
+    "trafficReview": "existing-unverified",
+    "logoReady": true,
+    "commissionGroups": {
+      "standard": [
+        8,
+        5.5,
+        2.6,
+        1
+      ],
+      "newCustomer": [
+        10.5,
+        8.25,
+        3.6
+      ]
+    }
   },
   {
     "name": "Simpletics",
     "domain": "simpletics.com",
     "aliases": [],
-    "category": "Home & Lifestyle",
+    "category": "Beauty & Personal Care",
     "cashbackRate": 2,
     "rateType": "fixed",
     "advertiserId": 117109,
@@ -35,7 +58,17 @@
     "logoSize": [
       168,
       168
-    ]
+    ],
+    "id": "simpletics",
+    "network": "awin",
+    "commission": 5,
+    "strategy": "standard",
+    "expiresLocal": "2027-02-12T18:23",
+    "stopAt": "2027-02-12T04:23:00Z",
+    "active": true,
+    "cashbackEligible": true,
+    "trafficReview": "existing-unverified",
+    "logoReady": true
   },
   {
     "name": "Tribesigns",
@@ -49,10 +82,104 @@
     "logo": "tribesigns.jpg",
     "logoSource": "https://ui.awin.com/images/upload/merchant/profile/92307.png",
     "href": "https://tribesigns.com/",
-    "details": "Activate in version 0.2.3 or later to open the Tribesigns homepage. Eligible purchases only.",
+    "details": "Commission terms under review. New activations paused.",
     "logoSize": [
       168,
       168
-    ]
+    ],
+    "id": "tribesigns",
+    "network": "awin",
+    "commission": 10,
+    "strategy": "standard",
+    "expiresLocal": null,
+    "stopAt": null,
+    "active": false,
+    "cashbackEligible": true,
+    "trafficReview": "existing-unverified",
+    "logoReady": true
+  },
+  {
+    "name": "ZAPAKA",
+    "domain": "zapaka.com",
+    "aliases": [],
+    "category": "Fashion & Apparel",
+    "advertiserId": 91139,
+    "href": "https://zapaka.com/",
+    "logo": "zapaka.png",
+    "logoSource": "https://ui.awin.com/images/upload/merchant/profile/91139.png",
+    "logoSize": [
+      168,
+      168
+    ],
+    "cashbackRate": 2,
+    "rateType": "fixed",
+    "details": "Eligible purchases only.",
+    "affiliateLink": "https://www.awin1.com/cread.php?awinmid=91139&awinaffid=3125514",
+    "id": "zapaka",
+    "network": "awin",
+    "commission": 10,
+    "strategy": "standard",
+    "expiresLocal": "2027-02-12T18:09",
+    "stopAt": "2027-02-12T04:09:00Z",
+    "active": false,
+    "cashbackEligible": false,
+    "trafficReview": "pending",
+    "logoReady": false
+  },
+  {
+    "name": "Moosehill",
+    "domain": "moosehillstore.com",
+    "aliases": [],
+    "category": "Outdoor & Activewear",
+    "advertiserId": 96701,
+    "href": "https://moosehillstore.com/",
+    "logo": "moosehillstore.png",
+    "logoSource": "https://ui.awin.com/images/upload/merchant/profile/96701.png",
+    "logoSize": [
+      168,
+      168
+    ],
+    "cashbackRate": 2,
+    "rateType": "fixed",
+    "details": "Eligible purchases only.",
+    "affiliateLink": "https://www.awin1.com/cread.php?awinmid=96701&awinaffid=3125514",
+    "id": "moosehillstore",
+    "network": "awin",
+    "commission": 10,
+    "strategy": "standard",
+    "expiresLocal": "2027-02-12T18:23",
+    "stopAt": "2027-02-12T04:23:00Z",
+    "active": false,
+    "cashbackEligible": false,
+    "trafficReview": "pending",
+    "logoReady": false
+  },
+  {
+    "name": "Ashimary Hair",
+    "domain": "ashimaryhair.com",
+    "aliases": [],
+    "category": "Beauty & Hair Care",
+    "advertiserId": 46793,
+    "href": "https://ashimaryhair.com/",
+    "logo": "ashimaryhair.png",
+    "logoSource": "https://ui.awin.com/images/upload/merchant/profile/46793.png",
+    "logoSize": [
+      168,
+      168
+    ],
+    "cashbackRate": 2,
+    "rateType": "fixed",
+    "details": "Eligible purchases only.",
+    "affiliateLink": "https://www.awin1.com/cread.php?awinmid=46793&awinaffid=3125514",
+    "id": "ashimaryhair",
+    "network": "awin",
+    "commission": 8,
+    "strategy": "standard",
+    "expiresLocal": "2027-02-12T18:24",
+    "stopAt": "2027-02-12T04:24:00Z",
+    "active": false,
+    "cashbackEligible": false,
+    "trafficReview": "pending",
+    "logoReady": false
   }
 ]
