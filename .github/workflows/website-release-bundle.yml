@@ -1,5 +1,8 @@
 name: Prepare Cloudflare website release
 on:
+  pull_request:
+    branches: [main]
+    paths: ["merchants.json", "src/components/Stores.jsx", ".github/scripts/merchants.mjs", ".github/workflows/website-release-bundle.yml"]
   push:
     branches: [main]
   workflow_dispatch:
@@ -45,3 +48,4 @@ jobs:
           path: dist/
           if-no-files-found: error
           retention-days: 7
+
