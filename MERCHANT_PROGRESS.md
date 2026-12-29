@@ -7,3 +7,5 @@ Deployed the verified eight-file bundle from Actions run 52410082961 to the exis
 
 ## Six-store rollout
 Publisher confirmed all six permissions. Added original header files for ZAPAKA, Moosehill and Ashimary Hair, restored Tribesigns with expiry review and retained the four conservative February cutoffs. Verify custom domain after release.
+
+PR 10 merged. Cloudflare Worker shy-feather-60f1 serves index-B37CBCoS.js on jointhe2club.com. Verified six visible cards and six decoded images in a new tab. Desktop/mobile browser CI passed. Render PR 18 live and all six public lookups return the expected rates. Supabase migration committed after rollback test.
