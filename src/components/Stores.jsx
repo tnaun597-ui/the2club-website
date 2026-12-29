@@ -5,7 +5,7 @@ import catalog from "../../merchants.json";
 
 function Stores() {
   const stores = catalog.filter(s => s.active && s.cashbackEligible && s.logoReady &&
-    (s.strategy === "aliexpress" || Date.parse(s.stopAt) > Date.now()));
+    (s.strategy === "aliexpress" || (s.allowUnknownExpiry && s.stopAt === null) || Date.parse(s.stopAt) > Date.now()));
   return (
     <section className="stores-section" id="stores" aria-labelledby="stores-heading">
       <div className="stores-shell">

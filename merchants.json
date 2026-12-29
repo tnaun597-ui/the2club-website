@@ -26,7 +26,7 @@
     "stopAt": null,
     "active": true,
     "cashbackEligible": true,
-    "trafficReview": "existing-unverified",
+    "trafficReview": "publisher-confirmed",
     "logoReady": true,
     "commissionGroups": {
       "standard": [
@@ -67,7 +67,7 @@
     "stopAt": "2027-02-12T04:23:00Z",
     "active": true,
     "cashbackEligible": true,
-    "trafficReview": "existing-unverified",
+    "trafficReview": "publisher-confirmed",
     "logoReady": true
   },
   {
@@ -82,7 +82,7 @@
     "logo": "tribesigns.jpg",
     "logoSource": "https://ui.awin.com/images/upload/merchant/profile/92307.png",
     "href": "https://tribesigns.com/",
-    "details": "Commission terms under review. New activations paused.",
+    "details": "Eligible purchases only. Activate before you order.",
     "logoSize": [
       168,
       168
@@ -93,10 +93,11 @@
     "strategy": "standard",
     "expiresLocal": null,
     "stopAt": null,
-    "active": false,
+    "active": true,
     "cashbackEligible": true,
-    "trafficReview": "existing-unverified",
-    "logoReady": true
+    "trafficReview": "publisher-confirmed",
+    "logoReady": true,
+    "allowUnknownExpiry": true
   },
   {
     "name": "ZAPAKA",
@@ -106,10 +107,10 @@
     "advertiserId": 91139,
     "href": "https://zapaka.com/",
     "logo": "zapaka.png",
-    "logoSource": "https://ui.awin.com/images/upload/merchant/profile/91139.png",
+    "logoSource": "https://zapaka.com/cdn/shop/files/LOGO-200x64-1.png?v=1614334212",
     "logoSize": [
-      168,
-      168
+      498,
+      159
     ],
     "cashbackRate": 2,
     "rateType": "fixed",
@@ -121,10 +122,10 @@
     "strategy": "standard",
     "expiresLocal": "2027-02-12T18:09",
     "stopAt": "2027-02-12T04:09:00Z",
-    "active": false,
-    "cashbackEligible": false,
-    "trafficReview": "pending",
-    "logoReady": false
+    "active": true,
+    "cashbackEligible": true,
+    "trafficReview": "publisher-confirmed",
+    "logoReady": true
   },
   {
     "name": "Moosehill",
@@ -134,10 +135,10 @@
     "advertiserId": 96701,
     "href": "https://moosehillstore.com/",
     "logo": "moosehillstore.png",
-    "logoSource": "https://ui.awin.com/images/upload/merchant/profile/96701.png",
+    "logoSource": "https://moosehillstore.com/cdn/shop/files/300.png?v=1693533401&width=280",
     "logoSize": [
-      168,
-      168
+      280,
+      102
     ],
     "cashbackRate": 2,
     "rateType": "fixed",
@@ -149,10 +150,10 @@
     "strategy": "standard",
     "expiresLocal": "2027-02-12T18:23",
     "stopAt": "2027-02-12T04:23:00Z",
-    "active": false,
-    "cashbackEligible": false,
-    "trafficReview": "pending",
-    "logoReady": false
+    "active": true,
+    "cashbackEligible": true,
+    "trafficReview": "publisher-confirmed",
+    "logoReady": true
   },
   {
     "name": "Ashimary Hair",
@@ -162,10 +163,10 @@
     "advertiserId": 46793,
     "href": "https://ashimaryhair.com/",
     "logo": "ashimaryhair.png",
-    "logoSource": "https://ui.awin.com/images/upload/merchant/profile/46793.png",
+    "logoSource": "https://www.ashimaryhair.com/cdn/shop/files/4d2c066e39207fb40af7d32691d09982_240x.png?v=1784939992",
     "logoSize": [
-      168,
-      168
+      240,
+      45
     ],
     "cashbackRate": 2,
     "rateType": "fixed",
@@ -177,9 +178,9 @@
     "strategy": "standard",
     "expiresLocal": "2027-02-12T18:24",
     "stopAt": "2027-02-12T04:24:00Z",
-    "active": false,
-    "cashbackEligible": false,
-    "trafficReview": "pending",
-    "logoReady": false
+    "active": true,
+    "cashbackEligible": true,
+    "trafficReview": "publisher-confirmed",
+    "logoReady": true
   }
 ]
